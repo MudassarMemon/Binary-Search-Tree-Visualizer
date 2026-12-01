@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360">
+  <!-- Original diagram for the traversal lesson. It replaces an Adobe Stock preview from t3.ftcdn.net, which was not copied. -->
+  <title>Traversal order of a binary search tree</title>
+  <g fill="none" stroke="#5c6b7a" stroke-width="2.5" stroke-linecap="round">
+    <path d="M250 78 L140 168"/>
+    <path d="M250 78 L360 168"/>
+    <path d="M140 168 L90 258"/>
+    <path d="M140 168 L190 258"/>
+    <path d="M360 168 L310 258"/>
+    <path d="M360 168 L410 258"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle">
+    <g>
+      <circle cx="250" cy="56" r="24" fill="#f4f8fc" stroke="#243044" stroke-width="2.5"/>
+      <text x="250" y="62">4</text>
+    </g>
+    <g>
+      <circle cx="140" cy="168" r="24" fill="#f4f8fc" stroke="#243044" stroke-width="2.5"/>
+      <text x="140" y="174">2</text>
+    </g>
+    <g>
+      <circle cx="360" cy="168" r="24" fill="#f4f8fc" stroke="#243044" stroke-width="2.5"/>
+      <text x="360" y="174">6</text>
+    </g>
+    <g>
+      <circle cx="90" cy="258" r="24" fill="#f4f8fc" stroke="#243044" stroke-width="2.5"/>
+      <text x="90" y="264">1</text>
+    </g>
+    <g>
+      <circle cx="190" cy="258" r="24" fill="#f4f8fc" stroke="#243044" stroke-width="2.5"/>
+      <text x="190" y="264">3</text>
+    </g>
+    <g>
+      <circle cx="310" cy="258" r="24" fill="#f4f8fc" stroke="#243044" stroke-width="2.5"/>
+      <text x="310" y="264">5</text>
+    </g>
+    <g>
+      <circle cx="410" cy="258" r="24" fill="#f4f8fc" stroke="#243044" stroke-width="2.5"/>
+      <text x="410" y="264">7</text>
+    </g>
+  </g>
+  <text x="250" y="328" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#243044" text-anchor="middle">In-order reads these nodes from left to right.</text>
+  <rect x="500" y="48" width="420" height="250" rx="14" fill="#f7fafc" stroke="#d3dee8" stroke-width="1.5"/>
+  <text x="710" y="92" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1b2430" text-anchor="middle">Visit order</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1b2430">
+    <text x="528" y="146" font-weight="700">In-order</text>
+    <text x="660" y="146">1, 2, 3, 4, 5, 6, 7</text>
+    <text x="528" y="196" font-weight="700">Pre-order</text>
+    <text x="660" y="196">4, 2, 1, 3, 6, 5, 7</text>
+    <text x="528" y="246" font-weight="700">Post-order</text>
+    <text x="660" y="246">1, 3, 2, 5, 7, 6, 4</text>
+  </g>
+</svg>
